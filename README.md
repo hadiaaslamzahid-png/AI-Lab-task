@@ -10,3 +10,7 @@ This project uses the Iris dataset for basic Machine Learning data exploration. 
 **Features:** Sepal Length, Sepal Width, Petal Length, Petal Width.
 **Target:** Species (Setosa, Versicolor, Virginica).
 **Tools:** Python, Pandas, Google Colab.
+**LAB 10:**
+# AI Lab 10 – EDA and Data Preprocessing
+This project explores and preprocesses the Iris dataset using Python and Pandas. It includes data analysis, visualization, duplicate removal, and a cleaned CSV dataset.
+**Dataset:** Iris Dataset (Kaggle)
