@@ -14,3 +14,6 @@ This project uses the Iris dataset for basic Machine Learning data exploration. 
 # AI Lab 10 – EDA and Data Preprocessing
 This project explores and preprocesses the Iris dataset using Python and Pandas. It includes data analysis, visualization, duplicate removal, and a cleaned CSV dataset.
 **Dataset:** Iris Dataset (Kaggle)
+# AI Lab 11 – Machine Learning Model Training and Evaluation
+
+This project uses the Iris dataset to train and evaluate a Random Forest Classifier using Python and Scikit-learn. It includes data preprocessing, train-test splitting, model prediction, evaluation metrics, and a saved trained model.
