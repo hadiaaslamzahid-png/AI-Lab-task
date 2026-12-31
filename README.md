@@ -5,3 +5,8 @@ A simple Python-based AI project that uses keyword matching and BFS to identify 
 **LAB 8**
 # Student Campus Guide
 A simple Python project that uses keyword matching and BFS to identify campus services and find the correct department route.
+# AI Lab 9 – Iris Dataset
+This project uses the Iris dataset for basic Machine Learning data exploration. Python and Pandas are used to load and inspect the dataset.
+**Features:** Sepal Length, Sepal Width, Petal Length, Petal Width.
+**Target:** Species (Setosa, Versicolor, Virginica).
+**Tools:** Python, Pandas, Google Colab.
