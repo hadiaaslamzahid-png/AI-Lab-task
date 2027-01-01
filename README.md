@@ -17,3 +17,6 @@ This project explores and preprocesses the Iris dataset using Python and Pandas.
 # AI Lab 11 – Machine Learning Model Training and Evaluation
 
 This project uses the Iris dataset to train and evaluate a Random Forest Classifier using Python and Scikit-learn. It includes data preprocessing, train-test splitting, model prediction, evaluation metrics, and a saved trained model.
+%%writefile README.md
+# AI Lab 12 – Flask Web App
+This project uses Flask to build an Iris Flower Prediction web application with a trained Random Forest model. It accepts four flower measurements, predicts the species, and handles invalid inputs.
