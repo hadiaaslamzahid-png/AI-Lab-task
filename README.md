@@ -20,3 +20,6 @@ This project uses the Iris dataset to train and evaluate a Random Forest Classif
 %%writefile README.md
 # AI Lab 12 – Flask Web App
 This project uses Flask to build an Iris Flower Prediction web application with a trained Random Forest model. It accepts four flower measurements, predicts the species, and handles invalid inputs.
+# Titanic Survival Prediction
+This project uses Machine Learning to predict Titanic passenger survival.
+It compares four models and uses Random Forest with Flask for predictions.
